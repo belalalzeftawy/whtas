@@ -1,0 +1,25 @@
+{
+  "name": "bot-albalabl",
+  "version": "1.0.0",
+  "description": "بوت البولبول 🐧 - بوت واتساب شامل بالعربية",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "arabic",
+    "nodejs"
+  ],
+  "author": "بلال الزفتاوي - 01019239586",
+  "license": "MIT",
+  "dependencies": {
+    "@distube/ytdl-core": "^4.16.12",
+    "axios": "^1.5.0",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.22.2",
+    "youtube-search-api": "^1.2.0"
+  }
+}
